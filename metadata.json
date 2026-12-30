@@ -1,0 +1,6 @@
+{
+  "name": "Kale Hakimiyeti",
+  "description": "Çimenlik bir ortaçağ haritasında buğday tarlaları, yel değirmenleri ve çoklu inşaatçılarla ekonomini kurup düşman kalesini yıkmaya çalıştığın gerçek zamanlı strateji oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
